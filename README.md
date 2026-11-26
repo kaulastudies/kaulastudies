@@ -8,11 +8,10 @@ I build practical software around problems where AI, real-world operations and d
 
 My current work spans AI and agent systems, evaluation and reliability, healthcare workflows, local and hybrid inference, automation, privacy-aware systems and verifiable digital infrastructure.
 
-## Open-source contributions and research credit
+## Open-source contributions
 
 | Project | Contribution |
 | --- | --- |
-| [The AI Lab · TIP](https://github.com/theailaborg/tip-protocol) | My agent provenance research paper and reference implementation are credited in the acknowledgments, Reference 1 and Appendix C of [TIP for AI Agents v1.7](https://theailab.org/whitepaper/TIP_for_AI_Agents_v1_7.html). The [reference implementation PR #383](https://github.com/theailaborg/tip-protocol/pull/383) is open. |
 | [MLCommons](https://github.com/mlcommons) | Merged [Endpoints CLI #170](https://github.com/mlcommons/endpoints-submission-cli/pull/170), which rejects incomplete accuracy results. Also submitted [ModelBench #1650](https://github.com/mlcommons/modelbench/pull/1650) and [Endpoints CLI #171](https://github.com/mlcommons/endpoints-submission-cli/pull/171). |
 | [Backstage Community Plugins](https://github.com/backstage/community-plugins) | Merged [PR #10964](https://github.com/backstage/community-plugins/pull/10964) to migrate the Periskop plugin tests to Jest 30. |
 | [Qiskit Ecosystem](https://qiskit.github.io/ecosystem/) | [Quantum Agent Gate](https://qiskit.github.io/ecosystem/p/7fac1a8e/) is listed in the ecosystem. I submitted [issue #1426](https://github.com/Qiskit/ecosystem/issues/1426) and the ecosystem merged [PR #1427](https://github.com/Qiskit/ecosystem/pull/1427). |
@@ -101,7 +100,7 @@ The public repository intentionally excludes patient data, hospital-confidential
 | Agents evaluated | Model replication on one frozen task | Adds the IBM Bob 2.2.0 agent pilot (merged), run through the same methodology |
 | Verification | Verifier qualification and mutation testing | Adds security hardening of the execution path ([PR #34](https://github.com/kaulastudies/ai-evaluation-lab/pull/34), in review) |
 | Written account | Repository documentation | Technical report, Verifying the Verifier |
-| Related contributions | MLCommons and Backstage | Adds Qiskit Ecosystem membership (merged 1 November) and the TIP reference demo (under review) |
+| Related contributions | MLCommons and Backstage | Adds the Qiskit Ecosystem listing for Quantum Agent Gate (merged 1 November) |
 | Commercial | Not defined | Fixed-scope founding pilot defined; first pilot in preparation |
 
 No paid customers yet. Claims stay bounded to committed tasks and preserved evidence.
@@ -110,7 +109,6 @@ No paid customers yet. Claims stay bounded to committed tasks and preserved evid
 
 1. Review and merge the Lab hardening work, then run a follow-up security scan.
 2. Run the first fixed-scope pilot with a team that builds or deploys coding agents, targeted for December 2026.
-3. Test agent-authority records on a sandbox workflow, starting from the TIP reference demo. No endorsement is implied.
 
 ## Community Learning
 
