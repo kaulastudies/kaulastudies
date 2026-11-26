@@ -1,4 +1,4 @@
-# Rama Chandra
+# Rama Chandra M
 
 **Independent Engineer & Product Builder**
 
@@ -7,6 +7,21 @@ AI Systems | AI Evaluation | Healthcare Technology | Agent Reliability | Automat
 I build practical software around problems where AI, real-world operations and dependable infrastructure meet.
 
 My current work spans AI and agent systems, evaluation and reliability, healthcare workflows, local and hybrid inference, automation, privacy-aware systems and verifiable digital infrastructure.
+
+## Open-source contributions and research credit
+
+| Project | Contribution |
+| --- | --- |
+| [The AI Lab · TIP](https://github.com/theailaborg/tip-protocol) | My agent provenance research paper and reference implementation are credited in the acknowledgments, Reference 1 and Appendix C of [TIP for AI Agents v1.7](https://theailab.org/whitepaper/TIP_for_AI_Agents_v1_7.html). The [reference implementation PR #383](https://github.com/theailaborg/tip-protocol/pull/383) is open. |
+| [MLCommons](https://github.com/mlcommons) | Merged [Endpoints CLI #170](https://github.com/mlcommons/endpoints-submission-cli/pull/170), which rejects incomplete accuracy results. Also submitted [ModelBench #1650](https://github.com/mlcommons/modelbench/pull/1650) and [Endpoints CLI #171](https://github.com/mlcommons/endpoints-submission-cli/pull/171). |
+| [Backstage Community Plugins](https://github.com/backstage/community-plugins) | Merged [PR #10964](https://github.com/backstage/community-plugins/pull/10964) to migrate the Periskop plugin tests to Jest 30. |
+| [Qiskit Ecosystem](https://qiskit.github.io/ecosystem/) | [Quantum Agent Gate](https://qiskit.github.io/ecosystem/p/7fac1a8e/) is listed in the ecosystem. I submitted [issue #1426](https://github.com/Qiskit/ecosystem/issues/1426) and the ecosystem merged [PR #1427](https://github.com/Qiskit/ecosystem/pull/1427). |
+| [Vedika](https://github.com/vedika-io) | Merged [Xalen Ephemeris #89](https://github.com/vedika-io/xalen-ephemeris/pull/89) to reject invalid validation evidence and make excluded coverage visible. |
+| [Evercraft Forge Operator](https://github.com/jgaethle10/forge-operator) | Worked with the Forge team on independent verification of recovery evidence. [Forge #1705](https://github.com/jgaethle10/forge-operator/issues/1705) · [Lab #35](https://github.com/kaulastudies/ai-evaluation-lab/issues/35). |
+
+Other public submissions include [Headlamp](https://github.com/kubernetes-sigs/headlamp/pull/7659), [OpenFeature](https://github.com/open-feature/open-feature-operator/pull/859), [Sarvam MCP](https://github.com/sarvamai/sarvam-mcp/pull/115), [Sarvam AI SDK](https://github.com/sarvam-ai/ai-sdk/pull/4) and [Google ADK](https://github.com/google/adk-python/pull/8042).
+
+[Browse the contribution index for individual PRs, issues and their recorded status](CONTRIBUTIONS_2026.md).
 
 ## Current Focus
 
@@ -96,34 +111,6 @@ No paid customers yet. Claims stay bounded to committed tasks and preserved evid
 1. Review and merge the Lab hardening work, then run a follow-up security scan.
 2. Run the first fixed-scope pilot with a team that builds or deploys coding agents, targeted for December 2026.
 3. Test agent-authority records on a sandbox workflow, starting from the TIP reference demo. No endorsement is implied.
-
-## Verified Open-Source Contributions
-
-[![MLCommons GitHub organization member](https://img.shields.io/badge/MLCommons-GitHub_org_member-0066b3)](https://github.com/mlcommons/endpoints-submission-cli/pull/170)
-
-**MLCommons GitHub organization member**, contributing to ModelBench and Endpoints submission validation. GitHub records the membership status on [PR #170](https://github.com/mlcommons/endpoints-submission-cli/pull/170).
-
-[![Backstage Community Plugins merged PR](https://img.shields.io/badge/Backstage%20Community%20Plugins-Merged%20PR-2ea44f)](https://github.com/backstage/community-plugins/pull/10964)
-
-*Proof-linked contribution badge (self-displayed), not an official Backstage organization membership credential.*
-
-**Independently accepted upstream:** [Backstage Community Plugins / Periskop — Jest 30 migration](https://github.com/backstage/community-plugins/pull/10964), maintainer reviewed, approved and merged.
-
-[![Qiskit Ecosystem](https://qisk.it/e-7fac1a8e)](https://qisk.it/e)
-
-**Qiskit Ecosystem member project:** [Quantum Agent Gate](https://qiskit.github.io/ecosystem/p/7fac1a8e/) — an experimental Qiskit 2.x integration for checking agent execution permissions and resource limits. [Maintainer-approved and merged upstream as PR #1427](https://github.com/Qiskit/ecosystem/pull/1427) on November 1, 2026 (UTC). Membership applies to Quantum Agent Gate; it does not imply IBM or Qiskit endorsement, security certification, or membership for all AI Evaluation Lab projects.
-
-**Other upstream contributions awaiting review:**
-- [Kubernetes SIG Headlamp — async stale-response regression protections](https://github.com/kubernetes-sigs/headlamp/pull/7659) — open.
-- [OpenFeature Operator — Pod annotation index regression test](https://github.com/open-feature/open-feature-operator/pull/859) — open.
-- [MLCommons ModelBench — dynamic SUT discovery](https://github.com/mlcommons/modelbench/pull/1650) — open.
-- [MLCommons Endpoints — reject incomplete accuracy aggregates](https://github.com/mlcommons/endpoints-submission-cli/pull/170) — open; hosted tests, lint, docs and CLA checks passed.
-- [MLCommons Endpoints — validate complete dataset passes](https://github.com/mlcommons/endpoints-submission-cli/pull/171) — draft under the repository's one-ready-PR limit; hosted tests, lint, docs and CLA checks passed.
-- [The AI Lab TIP Protocol, agentic provenance reference demo](https://github.com/theailaborg/tip-protocol/pull/383) — under review. A reference demo for signed agent actions, built as a starting point for testing agent-authority records.
-- [Google ADK Python — strict unmocked-tool simulation](https://github.com/google/adk-python/pull/8042) — draft, awaiting API review.
-- [Google ADK documentation — strict simulation guide](https://github.com/google/adk-docs/pull/2580) — draft, paired with the implementation.
-
-**[Public GitHub PR audit: 38 pull requests with individual source links](CONTRIBUTIONS_2026.md)** (snapshot: 2026-10-19). This is an audit of activity, not an organizational affiliation claim.
 
 ## Community Learning
 
