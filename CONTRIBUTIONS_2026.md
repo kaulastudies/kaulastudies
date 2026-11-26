@@ -2,7 +2,7 @@
 
 ## Upstream work checked 26 November 2026
 
-This snapshot covers 26 public pull requests authored by this account that were found and verified, plus the bot-authored Qiskit Ecosystem review PR. Each link leads to the current GitHub record.
+This snapshot covers 25 public pull requests authored by this account that were found and verified, plus the bot-authored Qiskit Ecosystem review PR. Each link leads to the current GitHub record.
 
 | Repository and PR | Work | Status at review |
 | --- | --- | --- |
@@ -13,7 +13,6 @@ This snapshot covers 26 public pull requests authored by this account that were 
 | [Qiskit/ecosystem #1427](https://github.com/Qiskit/ecosystem/pull/1427) | Add Quantum Agent Gate | Merged (bot-authored; linked project submission) |
 | [92meharali/qiskit-compiler-contribution-lab #2](https://github.com/92meharali/qiskit-compiler-contribution-lab/pull/2) | Update the teaching environment to Qiskit 2.6.2 | Open |
 | [92meharali/qiskit-compiler-contribution-lab #1](https://github.com/92meharali/qiskit-compiler-contribution-lab/pull/1) | Cover directive selection, DAG node order, and nonzero QDrift control | Merged |
-| [theailaborg/tip-protocol #383](https://github.com/theailaborg/tip-protocol/pull/383) | feat(examples): agentic provenance reference demo on TIP primitives | Open |
 | [sarvamai/sarvam-mcp #115](https://github.com/sarvamai/sarvam-mcp/pull/115) | fix: reject nonfinite and negative retry-after delays | Open |
 | [sarvam-ai/ai-sdk #4](https://github.com/sarvam-ai/ai-sdk/pull/4) | fix: preserve token usage in final streaming chunks | Open |
 | [mlcommons/endpoints-submission-cli #171](https://github.com/mlcommons/endpoints-submission-cli/pull/171) | fix: validate issued samples against the recorded dataset size | Open |
@@ -40,7 +39,6 @@ This snapshot covers 26 public pull requests authored by this account that were 
 - [vedika-io/xalen-ephemeris #88](https://github.com/vedika-io/xalen-ephemeris/issues/88) — validation: empty or malformed oracle input can return PASS.
 - [Qiskit/ecosystem #1426](https://github.com/Qiskit/ecosystem/issues/1426) — [Submission]: Quantum Agent Gate.
 - [Evercraft Forge Operator #1705](https://github.com/jgaethle10/forge-operator/issues/1705) and [AI Evaluation Lab #35](https://github.com/kaulastudies/ai-evaluation-lab/issues/35) — coordination on independent verification of recovery evidence.
-- [TIP for AI Agents v1.7](https://theailab.org/whitepaper/TIP_for_AI_Agents_v1_7.html) — acknowledgments, Reference 1 and Appendix C credit my research paper and reference implementation in PR #383.
 
 ## Historical snapshot
 
